@@ -1,0 +1,7 @@
+pen-reflections-site/
+  app/
+    page.tsx
+  package.json
+  tsconfig.json
+  next.config.ts
+  next-env.d.ts
